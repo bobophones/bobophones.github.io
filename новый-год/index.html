@@ -261,7 +261,7 @@ function burst(x,y,g){
     p.style.left=x+'px'; p.style.top=y+'px';
     p.style.background=cols[i%cols.length];
     document.body.appendChild(p);
-    const a=-Math.PI/2+(Math.random()-.5)*2.2, v=140+Math.random()*260;
+    const a=-Math.PI/2+(Math.random()-.5)*2.2, v=500+Math.random()*260;
     const dx=Math.cos(a)*v, dy=Math.sin(a)*v;
     const rot=(Math.random()-.5)*900;
     p.animate([
